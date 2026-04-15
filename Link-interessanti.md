@@ -1,3 +1,17 @@
+## [15-04-2026, 22:19:45] Recursive Language Models (RLMs): The Clever Hack That Gives AI Infinite Memory
+
+- **Author:** `Marco Mililotti`
+- **Message:**
+
+> Recursive Language Models (RLS) dal MIT:
+> ho trovato un'ottima spiegazione dell'architettura:
+> 
+> https://www.theneuron.ai/explainer-articles/recursive-language-models-rlms-the-clever-hack-that-gives-ai-infinite-memory
+> 
+> Di fatto, anziché riempire il contesto si dà al modello lo strumento (tool use) per accedere, navigare, indicizzare e estrarre le info da un archivio! Geniale.
+> 
+> Sarebbe interessante provarla: lib, implementazioni etc.
+
 ## [15-04-2026, 13:49:02] Reddit - The heart of the internet
 
 - **Author:** `Elvio`
