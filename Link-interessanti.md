@@ -1,3 +1,11 @@
+## [15-04-2026, 08:45:39] AI Accelerator Hailo-8 For Edge Devices | Fully Integrated Memory
+
+- **Author:** `Fabrizio Sebastiani`
+- **Message:**
+
+> qualcuno ha provato questi? https://hailo.ai/products/ai-accelerators/hailo-8-ai-accelerator/#hailo8-overview
+> ma servono davvero? mi pare costino troppo poco.....
+
 ## [15-04-2026, 08:42:29] I-DLM: Introspective Diffusion Language Models
 
 - **Author:** `Marco Mililotti`
