@@ -1,2 +1,2 @@
-* Riunione virtuale. Possibili date: 23/4/2026.
+* Riunione virtuale. Possibili date: 30/4/2026.
 
