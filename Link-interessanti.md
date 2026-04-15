@@ -1,12 +1,3 @@
-## [15-04-2026, 13:57:32] Riunioni · rhpk/ai-k-nights Wiki · GitHub
-
-- **Author:** `Cristiano Paris`
-- **Message:**
-
-> Quando facciamo la prossima riunione?
-> 
-> https://github.com/rhpk/ai-k-nights/wiki/Riunioni
-
 ## [15-04-2026, 13:49:02] Reddit - The heart of the internet
 
 - **Author:** `Elvio`
