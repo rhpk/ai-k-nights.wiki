@@ -1,3 +1,12 @@
+## [15-04-2026, 08:42:29] I-DLM: Introspective Diffusion Language Models
+
+- **Author:** `Marco Mililotti`
+- **Message:**
+
+> https://introspective-diffusion.github.io/
+> 
+> I modelli a diffusione sono veloci ma un po' meno precisi. Questa ricerca propone una soluzione.
+
 ## [14-04-2026, 20:45:42] GitHub - kontext-security/kontext-cli: Open-source CLI for AI coding agents. Give your coding agents access to services without exposing keys. · GitHub
 
 - **Author:** `Marco Mililotti`
