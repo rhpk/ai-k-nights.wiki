@@ -1,3 +1,10 @@
+## [16-04-2026, 05:39:25] GitHub - alexzhang13/rlm: General plug-and-play inference library for Recursive Language Models (RLMs), supporting various sandboxes. · GitHub
+
+- **Author:** `Roberto Cespa`
+- **Message:**
+
+> https://github.com/alexzhang13/rlm
+
 ## [15-04-2026, 22:19:45] Recursive Language Models (RLMs): The Clever Hack That Gives AI Infinite Memory
 
 - **Author:** `Marco Mililotti`
