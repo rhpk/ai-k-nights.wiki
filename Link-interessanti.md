@@ -1,3 +1,10 @@
+## [16-04-2026, 18:47:26] www.linkedin.com
+
+- **Author:** `Elvio`
+- **Message:**
+
+> https://www.linkedin.com/safety/go/?url=https%3A%2F%2Flnkd%2Ein%2Fd9p5-shX&urlhash=_M2j&mt=yqwSItlaPcFhSa0ktrhOjmO1wg42T-Fz5hJSNx1Yf49_Yk56wiZKn9SZSKv9E06TeEtEq6r5Qc44ERJdcVD2om65G2bY9drSHFWf6Zyg6T81LH31fvxYIYo&isSdui=true
+
 ## [16-04-2026, 05:39:25] GitHub - alexzhang13/rlm: General plug-and-play inference library for Recursive Language Models (RLMs), supporting various sandboxes. · GitHub
 
 - **Author:** `Roberto Cespa`
