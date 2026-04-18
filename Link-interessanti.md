@@ -1,3 +1,12 @@
+## [18-04-2026, 15:52:51] Link interessanti · rhpk/ai-k-nights Wiki · GitHub
+
+- **Author:** `Cristiano Paris`
+- **Message:**
+
+> Ho scritto un agente che monitora il gruppo e riposta i link di questo gruppo Whatsapp su questa pagina wiki di github:
+> 
+> https://github.com/rhpk/ai-k-nights/wiki/Link-interessanti
+
 ## [16-04-2026, 18:47:26] www.linkedin.com
 
 - **Author:** `Elvio`
