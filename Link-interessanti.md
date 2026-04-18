@@ -1,3 +1,13 @@
+## [18-04-2026, 15:53:03] qwen3-coder
+
+- **Author:** `Marco Mililotti`
+- **Message:**
+
+> sempre quella che dicevo sopra: qwen3-coder:30b  --> 06c1097efce0
+> A meno che non vuoi sapere un'altra cosa che non ho capito 🤔
+> 
+> Sennò guarda qui: https://ollama.com/library/qwen3-coder
+
 ## [18-04-2026, 15:52:55] Anthropic launches Claude Design, a Figma and Canva rival built on Claude - The New Stack
 
 - **Author:** `Cristiano Paris`
