@@ -1,3 +1,12 @@
+## [18-04-2026, 15:52:55] Anthropic launches Claude Design, a Figma and Canva rival built on Claude - The New Stack
+
+- **Author:** `Cristiano Paris`
+- **Message:**
+
+> Dopo Google Pitch, ecco Claude Design
+> 
+> https://thenewstack.io/anthropic-claude-design-launch/?shem=dsdf,sharefoc,agadiscoversdl,,sh/x/discover/m1/4
+
 ## [18-04-2026, 15:52:51] Link interessanti · rhpk/ai-k-nights Wiki · GitHub
 
 - **Author:** `Cristiano Paris`
