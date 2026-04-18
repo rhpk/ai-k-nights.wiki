@@ -1,3 +1,10 @@
+## [18-04-2026, 15:53:09] GitHub - cloudflare/artifact-fs: ArtifactFS is a filesystem driver designed to mount large git repos as quickly as possible, hydrating file contents on-the-fly instead of blocking on the initial clone. It's ideal for agents, sandboxes, containers and other use-cases where startup time is critical. · GitHub
+
+- **Author:** `Cristiano Paris`
+- **Message:**
+
+> https://github.com/cloudflare/artifact-fs?shem=dsdf,sharefoc,agadiscoversdl,,sh/x/discover/m1/4
+
 ## [18-04-2026, 15:53:05] Log in | TikTok
 
 - **Author:** `Cristiano Paris`
