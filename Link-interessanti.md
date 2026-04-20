@@ -1,3 +1,10 @@
+## [20-04-2026, 17:40:30] Meet OpenMythos: An Open-Source PyTorch Reconstruction of Claude Mythos Where 770M Parameters Match a 1.3B Transformer - MarkTechPost
+
+- **Author:** `Cristiano Paris`
+- **Message:**
+
+> https://www.marktechpost.com/2026/04/19/meet-openmythos-an-open-source-pytorch-reconstruction-of-claude-mythos-where-770m-parameters-match-a-1-3b-transformer/?shem=dsdf,sharefoc,agadiscoversdl,,sh/x/discover/m1/4
+
 ## [20-04-2026, 12:29:18] Terraform Registry
 
 - **Author:** `Cristiano Paris`
