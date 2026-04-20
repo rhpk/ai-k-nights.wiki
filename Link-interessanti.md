@@ -1,3 +1,10 @@
+## [20-04-2026, 09:11:28] AI-Radar | Local LLMs, AI Hardware & Trends Observatory
+
+- **Author:** `Cristiano Paris`
+- **Message:**
+
+> https://ai-radar.it/
+
 ## [18-04-2026, 15:53:09] GitHub - cloudflare/artifact-fs: ArtifactFS is a filesystem driver designed to mount large git repos as quickly as possible, hydrating file contents on-the-fly instead of blocking on the initial clone. It's ideal for agents, sandboxes, containers and other use-cases where startup time is critical. · GitHub
 
 - **Author:** `Cristiano Paris`
