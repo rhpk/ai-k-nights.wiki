@@ -1,3 +1,14 @@
+## [20-04-2026, 10:43:33] strix-halo-testing/llm-bench at main · lhl/strix-halo-testing · GitHub
+
+- **Author:** `Marco Mililotti`
+- **Message:**
+
+> Mi sembrano numeri di t/s un po' ottimisti per un modello denso da 70B. Qui:
+> https://github.com/lhl/strix-halo-testing/tree/main/llm-bench
+> i numeri sembrano un po' più impietosi, cioè 5 t/s.
+> 
+> Però magari ha fatto male i suoi test, il tizio o magari è migliorata la situazione coi driver ROC.
+
 ## [20-04-2026, 09:11:28] AI-Radar | Local LLMs, AI Hardware & Trends Observatory
 
 - **Author:** `Cristiano Paris`
