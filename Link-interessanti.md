@@ -1,3 +1,12 @@
+## [20-04-2026, 12:29:18] Terraform Registry
+
+- **Author:** `Cristiano Paris`
+- **Message:**
+
+> Peraltro, vast.ai ha pure un provider Terraform.
+> 
+> https://registry.terraform.io/providers/realnedsanders/vastai/latest/docs
+
 ## [20-04-2026, 12:21:07] Pricing | Scalable Serverless AI Infrastructure
 
 - **Author:** `Marco Mililotti`
