@@ -1,3 +1,11 @@
+## [20-04-2026, 12:09:18] Ci scusiamo per l'interruzione.
+
+- **Author:** `Marco Mililotti`
+- **Message:**
+
+> 4k già più credibile, usato:
+> https://www.ebay.it/itm/267126663036?_skw=mac+studio+ultra+128+gb+ram+usato&itmmeta=01KPNCNFX4HGA4XWMPH5FEMB4Q&hash=item3e31fd677c:g:w90AAOSwxT5laxDt&itmprp=enc%3AAQALAAAA4GfYFPkwiKCW4ZNSs2u11xAY1vs%2B%2FyQ%2BaUbmfKueMn6oPdse1ZwCPkAHA3hvW8F1MEqMI25xdDvKBkJ3e6BNVn%2FtnnUxARrdEqsojRgs322gvNo5rS%2FXYO7%2FqZbvPX6RNYpUxKzRX6HNqOIEYzcu08Uk1urpGAhutC8Y5226qt4MzcSY4h8BxM2YUvhS2W7nF57zr8uIkC9iTq6GCLflEVcZgRTmpOOZAzoaDIr70ED79t5uL58HKlfJ6XfftTXxc93uGYv5kUpnWP8ItloxmloP%2Falsle8mDDqZqkbS1Nhf%7Ctkp%3ABk9SR9L-1ay1Zw
+
 ## [20-04-2026, 12:06:12] APPLE MAC STUDIO M3 ULTRA 512GB RAM 32-CORE 80-CORE GPU 4TB SSD. | eBay
 
 - **Author:** `Marco Mililotti`
