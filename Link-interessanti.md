@@ -1,3 +1,10 @@
+## [20-04-2026, 20:28:26] share.google
+
+- **Author:** `Elvio`
+- **Message:**
+
+> Ecco il mini PC AI giapponese super compatto con CPU RISC-V - HDblog.it https://share.google/sSEM7DpYgVFdN2GlO
+
 ## [20-04-2026, 17:40:30] Meet OpenMythos: An Open-Source PyTorch Reconstruction of Claude Mythos Where 770M Parameters Match a 1.3B Transformer - MarkTechPost
 
 - **Author:** `Cristiano Paris`
