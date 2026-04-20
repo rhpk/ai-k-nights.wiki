@@ -1,3 +1,13 @@
+## [20-04-2026, 12:06:12] APPLE MAC STUDIO M3 ULTRA 512GB RAM 32-CORE 80-CORE GPU 4TB SSD. | eBay
+
+- **Author:** `Marco Mililotti`
+- **Message:**
+
+> Usato:
+> https://www.ebay.it/itm/377114943449?_skw=mac+studio+ultra+128+gb+ram+usato&itmmeta=01KPNCD8CYWN3D77WW6T74VAV4&hash=item57cdcd5fd9:g:smAAAeSwdRNp4KCQ&itmprp=enc%3AAQALAAAA4GfYFPkwiKCW4ZNSs2u11xATfLiskIBM%2F61pE7Qo6SBUbMbsdV%2BzYbCFp0wceehnXdZbOvqpzkB2TWG0WyGhNGc8ORh7yh587lS9xgJL74dslkU1ZUNZ8t8%2BA2XNaEe%2FLmAuqIy9jIq7kGMxtKjNt1jCICDYGsKX%2FQw9OEoHI2oI3DXgVvtMXcoTgivHzb6%2Fz9Yz994f%2FM67wq4uajjAFoQLxTvTr80dHt%2FDMyadZTZNSl5NOr4kk4e5P%2FyVqFW2ypmMLgrdZQjDI6s2CivhFAmphCpuO0ggOtE8UFZ8vcC1%7Ctkp%3ABk9SR96Gtay1Zw
+> 
+> Ma... chi si fida?
+
 ## [20-04-2026, 10:44:58] Bosgame M5 AI Mini Desktop Ryzen AI Max+ 395 96GB/128GB+2TB
 
 - **Author:** `Roberto Cespa`
