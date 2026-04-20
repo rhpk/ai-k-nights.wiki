@@ -1,3 +1,12 @@
+## [20-04-2026, 12:21:07] Pricing | Scalable Serverless AI Infrastructure
+
+- **Author:** `Marco Mililotti`
+- **Message:**
+
+> Conviene la 5090 in cloud, secondo me.
+> Però se entri in questa logica, sempre secondo me, è meglio l'inferenza LLM direttamente in cloud, es:
+> https://regolo.ai/pricing/
+
 ## [20-04-2026, 12:09:18] Ci scusiamo per l'interruzione.
 
 - **Author:** `Marco Mililotti`
