@@ -1,3 +1,10 @@
+## [20-04-2026, 10:44:58] Bosgame M5 AI Mini Desktop Ryzen AI Max+ 395 96GB/128GB+2TB
+
+- **Author:** `Roberto Cespa`
+- **Message:**
+
+> https://www.bosgamepc.com/products/bosgame-m5-ai-mini-desktop-ryzen-ai-max-395
+
 ## [20-04-2026, 10:43:33] strix-halo-testing/llm-bench at main · lhl/strix-halo-testing · GitHub
 
 - **Author:** `Marco Mililotti`
