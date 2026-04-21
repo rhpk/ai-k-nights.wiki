@@ -1,3 +1,10 @@
+## [21-04-2026, 09:53:14] GitHub - flyingsurveyor/qrfs: QR FileSystem: a physical, offline, encrypted data transport and storage system based on QR · GitHub
+
+- **Author:** `Elvio`
+- **Message:**
+
+> https://github.com/flyingsurveyor/qrfs
+
 ## [21-04-2026, 07:47:09] AI e Sovranità del dato: il team di Regolo.ai e Seeweb a Roma il 27 aprile 2026 per l’AI Salon | RegTech News
 
 - **Author:** `Marco Mililotti`
