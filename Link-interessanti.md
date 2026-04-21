@@ -1,3 +1,11 @@
+## [21-04-2026, 07:47:09] AI e Sovranità del dato: il team di Regolo.ai e Seeweb a Roma il 27 aprile 2026 per l’AI Salon | RegTech News
+
+- **Author:** `Marco Mililotti`
+- **Message:**
+
+> Nel caso possa interessare a qualcuno => Roma, AI Salon, lunedì prossimo
+> https://www.dariodenni.it/ai-e-sovranita-del-dato-il-team-di-regolo-ai-e-seeweb-a-roma-il-27-aprile-2026-per-lai-salon/
+
 ## [20-04-2026, 20:28:26] share.google
 
 - **Author:** `Elvio`
