@@ -1,3 +1,10 @@
+## [23-04-2026, 05:46:42] venturebeat.com
+
+- **Author:** `Cristiano Paris`
+- **Message:**
+
+> https://venturebeat.com/technology/googles-gemini-can-now-run-on-a-single-air-gapped-server-and-vanish-when-you-pull-the-plug?shem=dsdf,sharefoc,agadiscoversdl,,sh/x/discover/m1/4
+
 ## [21-04-2026, 09:53:14] GitHub - flyingsurveyor/qrfs: QR FileSystem: a physical, offline, encrypted data transport and storage system based on QR · GitHub
 
 - **Author:** `Elvio`
