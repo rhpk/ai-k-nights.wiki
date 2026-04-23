@@ -1,3 +1,13 @@
+## [23-04-2026, 10:58:37] GitHub - Ian-stetsenko/lore-protocol: Lore: A structured knowledge protocol for AI coding agents — repurposing git commit messages as decision records (arXiv:2603.15566) · GitHub
+
+- **Author:** `Marco Mililotti`
+- **Message:**
+
+> https://github.com/Ian-stetsenko/lore-protocol
+> 
+> Ecco, c'è un paper su ArXiv interessante e una implementazione che fa proprio questo:
+> usa i commenti git per memorizzare informazioni sul modello, prompt, constraint, temperature etc.
+
 ## [23-04-2026, 05:46:42] venturebeat.com
 
 - **Author:** `Cristiano Paris`
