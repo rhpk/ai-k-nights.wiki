@@ -1,3 +1,10 @@
+## [24-04-2026, 21:32:28] GitHub - google/skills: Agent Skills for Google products and technologies · GitHub
+
+- **Author:** `Cristiano Paris`
+- **Message:**
+
+> https://github.com/google/skills
+
 ## [23-04-2026, 10:58:37] GitHub - Ian-stetsenko/lore-protocol: Lore: A structured knowledge protocol for AI coding agents — repurposing git commit messages as decision records (arXiv:2603.15566) · GitHub
 
 - **Author:** `Marco Mililotti`
