@@ -1,3 +1,10 @@
+## [25-04-2026, 04:52:00] KyleHessling1/Qwopus-GLM-18B-Merged-GGUF · Hugging Face
+
+- **Author:** `Cristiano Paris`
+- **Message:**
+
+> https://huggingface.co/KyleHessling1/Qwopus-GLM-18B-Merged-GGUF
+
 ## [25-04-2026, 04:51:25] Qwopus3.6 - a Jackrong Collection
 
 - **Author:** `Cristiano Paris`
