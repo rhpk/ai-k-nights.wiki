@@ -1,3 +1,10 @@
+## [25-04-2026, 04:51:25] Qwopus3.6 - a Jackrong Collection
+
+- **Author:** `Cristiano Paris`
+- **Message:**
+
+> https://huggingface.co/collections/Jackrong/qwopus36
+
 ## [24-04-2026, 21:32:28] GitHub - google/skills: Agent Skills for Google products and technologies · GitHub
 
 - **Author:** `Cristiano Paris`
