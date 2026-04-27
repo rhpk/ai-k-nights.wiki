@@ -1,3 +1,14 @@
+## [27-04-2026, 18:37:38] GitHub - HQarroum/docker-android: 🤖 A minimal and customizable Docker image running the Android emulator as a service. · GitHub
+
+- **Author:** `Cristiano Paris`
+- **Message:**
+
+> Magari su questo:
+> 
+> https://github.com/HQarroum/docker-android
+> 
+> A quel punto neanche ti serve più il cellulare.
+
 ## [27-04-2026, 16:45:34] GitHub - unitedbyai/droidclaw: turn old phones into ai agents - give it a goal in plain english. it reads the screen, thinks about what to do, taps and types via adb, and repeats until the job is done. · GitHub
 
 - **Author:** `Cristiano Paris`
