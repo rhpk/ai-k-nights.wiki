@@ -1,3 +1,11 @@
+## [27-04-2026, 06:52:59] deepseek-ai/DeepSeek-V4-Flash · Hugging Face
+
+- **Author:** `Marco Mililotti`
+- **Message:**
+
+> È uscito v4 di Deepseek, anche se non pare migliore di Kimi2.6 è comunque interessante:
+> https://huggingface.co/deepseek-ai/DeepSeek-V4-Flash
+
 ## [25-04-2026, 04:52:00] KyleHessling1/Qwopus-GLM-18B-Merged-GGUF · Hugging Face
 
 - **Author:** `Cristiano Paris`
