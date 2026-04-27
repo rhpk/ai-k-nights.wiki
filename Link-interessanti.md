@@ -1,3 +1,10 @@
+## [27-04-2026, 16:45:34] GitHub - unitedbyai/droidclaw: turn old phones into ai agents - give it a goal in plain english. it reads the screen, thinks about what to do, taps and types via adb, and repeats until the job is done. · GitHub
+
+- **Author:** `Cristiano Paris`
+- **Message:**
+
+> https://github.com/unitedbyai/droidclaw
+
 ## [27-04-2026, 06:52:59] deepseek-ai/DeepSeek-V4-Flash · Hugging Face
 
 - **Author:** `Marco Mililotti`
