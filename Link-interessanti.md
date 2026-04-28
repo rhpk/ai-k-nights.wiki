@@ -1,3 +1,10 @@
+## [28-04-2026, 10:51:25] GitHub - nextlevelbuilder/ui-ux-pro-max-skill: An AI SKILL that provide design intelligence for building professional UI/UX multiple platforms · GitHub
+
+- **Author:** `Cristiano Paris`
+- **Message:**
+
+> https://github.com/nextlevelbuilder/ui-ux-pro-max-skill
+
 ## [28-04-2026, 06:33:17] Canonical lays out a plan for AI in Ubuntu Linux | The Verge
 
 - **Author:** `Marco Mililotti`
