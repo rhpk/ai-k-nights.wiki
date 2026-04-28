@@ -6,8 +6,6 @@ https://github.com/browser-use/browser-use
 
 Questo è il sito.
 
-## [28-04-2026] News e ultime notizie su politica, cronaca, giustizia, economia | Il Fatto Quotidiano
-
 ## [28-04-2026, 11:48:29] A000045 - OEIS
 
 - **Author:** `Cristiano Paris`
