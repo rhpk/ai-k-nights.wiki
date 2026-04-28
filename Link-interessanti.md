@@ -1,7 +1,3 @@
-## [28-04-2026] Google Maps
-
-https://www.google.com/maps
-
 ## [28-04-2026, 11:48:29] A000045 - OEIS
 
 - **Author:** `Cristiano Paris`
