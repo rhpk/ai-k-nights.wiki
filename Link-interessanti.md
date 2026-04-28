@@ -1,3 +1,12 @@
+## [28-04-2026, 06:33:17] Canonical lays out a plan for AI in Ubuntu Linux | The Verge
+
+- **Author:** `Marco Mililotti`
+- **Message:**
+
+> https://www.theverge.com/tech/919411/canonical-ubuntu-linux-ai-features
+> 
+> Immagino vogliano usare le TPU sempre più presenti nei computer moderni.
+
 ## [27-04-2026, 18:37:38] GitHub - HQarroum/docker-android: 🤖 A minimal and customizable Docker image running the Android emulator as a service. · GitHub
 
 - **Author:** `Cristiano Paris`
