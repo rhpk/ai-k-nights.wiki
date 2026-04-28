@@ -8,17 +8,6 @@ Questo è il sito.
 
 ## [28-04-2026] News e ultime notizie su politica, cronaca, giustizia, economia | Il Fatto Quotidiano
 
-**Author:** Cristiano Paris
-
-Ennesimo test per l'agent:
-
-https://www.ilfattoquotidiano.it/
-
-## [28-04-2026] la Repubblica - News in tempo reale - Le notizie e i video di politica, cronaca, economia, sport
-
-- **Author:** Cristiano Paris
-- **URL:** https://www.repubblica.it/?refresh_ce
-
 ## [28-04-2026, 11:48:29] A000045 - OEIS
 
 - **Author:** `Cristiano Paris`
