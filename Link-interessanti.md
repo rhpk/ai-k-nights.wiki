@@ -1,3 +1,11 @@
+## [28-04-2026] GitHub - browser-use/browser-use: 🌐 Make websites accessible for AI agents. Automate tasks online with ease. · GitHub
+
+**Author:** Cristiano Paris
+
+https://github.com/browser-use/browser-use
+
+Questo è il sito.
+
 ## [28-04-2026] News e ultime notizie su politica, cronaca, giustizia, economia | Il Fatto Quotidiano
 
 **Author:** Cristiano Paris
