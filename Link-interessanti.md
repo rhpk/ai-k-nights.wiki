@@ -1,3 +1,10 @@
+## [28-04-2026, 11:48:29] A000045 - OEIS
+
+- **Author:** `Cristiano Paris`
+- **Message:**
+
+> Ho chiesto a Nemotron di creare uno script Zig per mostrare i primi N numeri di Fibonacci, con N preso dall'utente. Nemotron lo ha scritto. Poi ho chiesto di creare un test per verificare che il programma funzionasse. Nello specifico, il test doveva tirare giù i primi 30 numeri da una fonte autorevole (ho suggerito https://oeis.org/A000045) e poi confrontarli con l'output del programma con N=30.
+
 ## [28-04-2026, 10:51:25] GitHub - nextlevelbuilder/ui-ux-pro-max-skill: An AI SKILL that provide design intelligence for building professional UI/UX multiple platforms · GitHub
 
 - **Author:** `Cristiano Paris`
