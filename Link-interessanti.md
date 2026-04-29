@@ -1,3 +1,9 @@
+## [29-04-2026] L'AI di Claude-Cursor ha combinato un disastro (e ha confessato)
+
+**Author:** Claudio Dosio
+
+L'AI di Claude-Cursor ha combinato un disastro (e ha confessato) https://share.google/CVmrpdgWAnCVL2f8d
+
 ## [29-04-2026] fib_test_final.zig · GitHub
 
 **Author:** Cristiano Paris
