@@ -1,3 +1,11 @@
+## [29-04-2026] fib_test_final.zig · GitHub
+
+**Author:** Cristiano Paris
+
+@273731167502447 Vedi? Il mio fa il parsing.
+
+https://gist.github.com/rhpk/d7e594081a7b2bcc18e8bee1f0cdc33d
+
 ## [28-04-2026] GitHub - browser-use/browser-use: 🌐 Make websites accessible for AI agents. Automate tasks online with ease. · GitHub
 
 **Author:** Cristiano Paris
