@@ -1,3 +1,9 @@
+## [01-05-2026] www.manilatimes.net
+
+**Author:** Cristiano Paris
+
+https://www.manilatimes.net/2026/04/28/tmt-newswire/globenewswire/multiverse-computing-launches-littlelamb-model-family-on-hugging-face-expanding-compact-ai-for-edge-on-device-and-agentic-use-cases/2330478?shem=dsdf,sharefoc,agadiscoversdl,,sh/x/discover/m1/4
+
 ## [29-04-2026] L'AI di Claude-Cursor ha combinato un disastro (e ha confessato)
 
 **Author:** Claudio Dosio
