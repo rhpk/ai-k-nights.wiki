@@ -1,3 +1,11 @@
+## [03-05-2026] An open-weights Chinese model just beat Claude, GPT-5.5, and Gemini in a programming challenge - ThinkPol
+
+**Author:** Marco Mililotti
+
+Kimi k2.6, un altro risultato interessante 
+
+https://thinkpol.ca/2026/04/30/an-open-weights-chinese-model-just-beat-claude-gpt-5-5-and-gemini-in-a-programming-challenge/
+
 ## [01-05-2026] GitHub - tile-ai/tilelang: Domain-specific language designed to streamline the development of high-performance GPU/CPU/Accelerators kernels · GitHub
 
 **Author:** Cristiano Paris
