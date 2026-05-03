@@ -1,3 +1,12 @@
+## [03-05-2026] HN SOTA — Model popularity | HN Update
+
+**Author:** Marco Mililotti
+
+Qui c'è qualcuno che analizza i post su HN per valutare quale sia il SOTA LLM per il coding:
+https://hnup.date/hn-sota
+
+Interessante che Kimi2.6 non abbia sentiment negativi.
+
 ## [03-05-2026] nemotron3
 
 **Author:** Marco Mililotti
