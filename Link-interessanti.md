@@ -1,3 +1,11 @@
+## [03-05-2026] nemotron3
+
+**Author:** Marco Mililotti
+
+Questo modello sulle vostre GPU dovrebbe andare:
+Nemotron 3 nano omni (audio, image, text)
+https://ollama.com/library/nemotron3
+
 ## [03-05-2026] An open-weights Chinese model just beat Claude, GPT-5.5, and Gemini in a programming challenge - ThinkPol
 
 **Author:** Marco Mililotti
