@@ -1,3 +1,11 @@
+## [03-05-2026] HyperspaceAI · GitHub
+
+**Author:** Cristiano Paris
+
+Conoscevate?
+
+https://github.com/hyperspaceai
+
 ## [03-05-2026] HN SOTA — Model popularity | HN Update
 
 **Author:** Marco Mililotti
