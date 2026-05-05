@@ -1,3 +1,13 @@
+## [05-05-2026] Talkie 1930 - a Hugging Face Space by multimodalart
+
+**Author:** Cristiano Paris
+
+Intanto vi posto questo che è interessante.
+
+https://huggingface.co/spaces/multimodalart/talkie-1930
+
+Un LLM addestrato au token di  documenti antecedenti al 1930.. Quindi niente Internet e niente linguaggi di programmazione. E pare che con il giusto contesto sia in grado di scrivere e analizzare il codice.
+
 ## [05-05-2026] Open-Source No-Code Automation & AI Orchestration | CodeZero
 
 **Author:** Cristiano Paris
