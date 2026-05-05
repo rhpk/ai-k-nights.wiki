@@ -1,3 +1,9 @@
+## [05-05-2026] Open-Source No-Code Automation & AI Orchestration | CodeZero
+
+**Author:** Cristiano Paris
+
+Io per ora stavo guardando https://codezero.build/
+
 ## [05-05-2026] GitHub - mixa3607/ML-gfx906: ML software (llama.cpp, ComfyUI, vLLM) builds for AMD gfx906 GPUs, e.g. Radeon VII / MI50 / MI60 · GitHub
 
 **Author:** Cristiano Paris
