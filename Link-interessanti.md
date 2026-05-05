@@ -1,3 +1,13 @@
+## [05-05-2026] GitHub - mixa3607/ML-gfx906: ML software (llama.cpp, ComfyUI, vLLM) builds for AMD gfx906 GPUs, e.g. Radeon VII / MI50 / MI60 · GitHub
+
+**Author:** Cristiano Paris
+
+Per i possessori di MI50:
+
+https://github.com/mixa3607/ML-gfx906
+
+C'è anche vLLM. Ora sto provando ComfyUI per sfizio.
+
 ## [03-05-2026] HyperspaceAI · GitHub
 
 **Author:** Cristiano Paris
