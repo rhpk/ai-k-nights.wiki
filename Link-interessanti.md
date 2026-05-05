@@ -1,3 +1,20 @@
+## [05-05-2026] Cleartext Passwords in MS Edge? In 2026? - SANS ISC
+
+**Author:** Marco Mililotti
+
+## Scusate l'off topic
+
+Ho creduto a una bufala, all'inizio. Dai, pwd in chiaro in memoria nel 2026 no!? MS Edge, poi? No. Giusto?
+
+https://isc.sans.edu/diary/Cleartext+Passwords+in+MS+Edge+In+2026/32954/
+
+TL;DR;
+se memorizzate pwd su Edge non fatelo, rimuovetele. In ufficio come a casa. Edge quando parte si mette tutte le pwd in memoria, in chiaro 🤯 Se accedi da UI ti chiede la pwd, ma intanto in memoria è tutto lì, in chiaro.
+
+🤦‍♂️
+E secondo MS, ciò è voluto.
+🤷‍♂️
+
 ## [05-05-2026] Talkie 1930 - a Hugging Face Space by multimodalart
 
 **Author:** Cristiano Paris
