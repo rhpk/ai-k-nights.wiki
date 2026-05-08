@@ -1,3 +1,9 @@
+## [08-05-2026] GitHub - zai-org/GLM-OCR: GLM-OCR: Accurate ×  Fast × Comprehensive · GitHub
+
+**Author:** Escape_82
+
+https://github.com/zai-org/GLM-OCR appena visto, sembra interessante
+
 ## [05-05-2026] Cleartext Passwords in MS Edge? In 2026? - SANS ISC
 
 **Author:** Marco Mililotti
