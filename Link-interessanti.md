@@ -1,3 +1,9 @@
+## [09-05-2026] Multi-token-prediction in Gemma 4
+
+**Author:** Cristiano Paris
+
+https://blog.google/innovation-and-ai/technology/developers-tools/multi-token-prediction-gemma-4/
+
 ## [08-05-2026] GitHub - zai-org/GLM-OCR: GLM-OCR: Accurate ×  Fast × Comprehensive · GitHub
 
 **Author:** Escape_82
