@@ -1,3 +1,13 @@
+## [10-05-2026] milvus.io
+
+**Author:** Marco Mililotti
+
+Sembra che abbiamo implementato anche una cache KV condivisa tra i layer del modello:
+https://milvus.io/ai-quick-reference/what-advantage-does-shared-kv-cache-provide-gemma-4
+
+Questo fa effettivamente risparmiare memoria sulla GPU ('na salvezza per me che sto su 24gb).
+Noto però che ciò sembra avere un costo: il tempo di elaborazione cresce un po'. Appena osservabile al momento. L'accesso a questa cache condivisa può fare sorgere dei colli di bottiglia nel processamento dei token??!
+
 ## [09-05-2026] Multi-token-prediction in Gemma 4
 
 **Author:** Cristiano Paris
