@@ -1,3 +1,9 @@
+## [10-05-2026] GitHub - NachoSEO/claudegram: Telegram bot that bridges messages to Claude Code · GitHub
+
+**Author:** Elvio
+
+https://github.com/NachoSEO/claudegram
+
 ## [10-05-2026] milvus.io
 
 **Author:** Marco Mililotti
