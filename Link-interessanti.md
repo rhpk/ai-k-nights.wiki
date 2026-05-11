@@ -1,3 +1,9 @@
+## [11-05-2026] mixa3607/llama.cpp-gfx906 - Docker Image
+
+**Author:** Cristiano Paris
+
+Per @148880830251163, ho usato le immagini docker da https://hub.docker.com/r/mixa3607/llama.cpp-gfx906/tags?name=rocm-7.2.1. Quindi ho usato l'ultima version di rocm sulla mia MI50!
+
 ## [10-05-2026] GitHub - NachoSEO/claudegram: Telegram bot that bridges messages to Claude Code · GitHub
 
 **Author:** Elvio
