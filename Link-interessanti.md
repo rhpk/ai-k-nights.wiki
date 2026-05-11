@@ -1,3 +1,25 @@
+## [11-05-2026] A000045 - OEIS
+
+**Author:** Cristiano Paris
+
+Questo il prompt:
+
+Use /workspace/opencode/workspace as the workspace space for this request.
+
+Write a program in Zig that:
+- Read a natural number from the user (N).
+- Print out the first N numbers in the Fibonacci sequence.
+
+Ensure the program can be built and run successfully. Possibly, install the Zig compiler (this is an Alpine Linux system so use apk).
+
+Then, write tests that check that the program works by invoking the program and checking the results. When checking the results, the test program must download the Fibonacci sequence by parsing the document at:
+
+https://oeis.org/A000045
+
+and comparing the first 20 numbers. When downloading and parsing the HTML page, use Zig-native tools and libraries.
+
+Ensure that the tests can be run and that the main program outputs the correct results.
+
 ## [11-05-2026] www.youtube.com
 
 **Author:** Roberto Cespa
