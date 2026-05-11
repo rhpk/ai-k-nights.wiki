@@ -1,3 +1,10 @@
+## [11-05-2026] www.youtube.com
+
+**Author:** Roberto Cespa
+
+@146900883898497 : https://www.youtube.com/watch?v=h6bK1-EX42A
+Non ho ancora avuto modo di vederlo quindi non so se dice qualcosa in più rispetto a quanto sappiamo
+
 ## [11-05-2026] mixa3607/llama.cpp-gfx906 - Docker Image
 
 **Author:** Cristiano Paris
