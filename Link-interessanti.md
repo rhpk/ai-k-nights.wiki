@@ -1,3 +1,9 @@
+## [11-05-2026] Floci — Fast, Free AWS Emulator
+
+**Author:** Elvio
+
+https://floci.io/#
+
 ## [11-05-2026] A000045 - OEIS
 
 **Author:** Cristiano Paris
