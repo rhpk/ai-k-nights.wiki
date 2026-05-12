@@ -1,3 +1,12 @@
+## [12-05-2026] Postmortem: TanStack npm supply-chain compromise | TanStack Blog
+
+**Author:** Marco Mililotti
+
+Considerato quanto è diffuso npm e le sue librerie...
+https://tanstack.com/blog/npm-supply-chain-compromise-postmortem
+
+Interessante l'analisi post mortem di quanto accaduto in questo attacco alla *supply chain* . Oggi l'ecosistema npm è molto usato in AI e Cloud, per dire.
+
 ## [12-05-2026] OpenAI just released its answer to Claude Mythos | The Verge
 
 **Author:** Marco Mililotti
