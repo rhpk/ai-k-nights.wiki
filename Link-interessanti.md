@@ -1,3 +1,9 @@
+## [12-05-2026] RCE in VSCode Copilot Chat | Hacktron AI
+
+**Author:** Elvio
+
+https://www.hacktron.ai/blog/rce-in-vscode-copilot
+
 ## [12-05-2026] Postmortem: TanStack npm supply-chain compromise | TanStack Blog
 
 **Author:** Marco Mililotti
