@@ -1,3 +1,12 @@
+## [12-05-2026] OpenAI just released its answer to Claude Mythos | The Verge
+
+**Author:** Marco Mililotti
+
+https://www.theverge.com/ai-artificial-intelligence/928342/openai-daybreak-security-ai
+
+La risposta a Mythos 🙂
+Interessante l'approccio, derivare un threat model dalla base codice dell'azienda, trovare vettori d'attacco e validare possibili vulnerabilità!
+
 ## [11-05-2026] Floci — Fast, Free AWS Emulator
 
 **Author:** Elvio
