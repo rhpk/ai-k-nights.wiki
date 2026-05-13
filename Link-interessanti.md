@@ -1,3 +1,9 @@
+## [13-05-2026] Log in | TikTok
+
+**Author:** Cristiano Paris
+
+https://vm.tiktok.com/ZGdHHgpNs/
+
 ## [12-05-2026] RCE in VSCode Copilot Chat | Hacktron AI
 
 **Author:** Elvio
