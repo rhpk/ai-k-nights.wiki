@@ -1,3 +1,9 @@
+## [13-05-2026] Microsoft researchers find AI models and agents can't handle long-running tasks
+
+**Author:** Cristiano Paris
+
+https://www.theregister.com/ai-ml/2026/05/11/microsoft-researchers-find-ai-models-and-agents-cant-handle-long-running-tasks/5238263?shem=dsdf,sharefoc,agadiscoversdl,,sh/x/discover/m1/4
+
 ## [13-05-2026] Log in | TikTok
 
 **Author:** Cristiano Paris
