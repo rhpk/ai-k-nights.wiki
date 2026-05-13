@@ -1,3 +1,10 @@
+## [13-05-2026] LLMs Corrupt Your Documents When You Delegate
+
+**Author:** Marco Mililotti
+
+Molto interessante soprattuto considerando che OpenAI e Anthropic vendono i loro modelli come in grado di lavorare continuamente ore e ore per risolvere un problema.
+Ben vengano test reali: https://arxiv.org/html/2604.15597v1
+
 ## [13-05-2026] Microsoft researchers find AI models and agents can't handle long-running tasks
 
 **Author:** Cristiano Paris
