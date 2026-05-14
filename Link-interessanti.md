@@ -1,3 +1,9 @@
+## [14-05-2026] GitHub - OctogentAI/Octogent: Your own personal AI Octogent. Any OS. Any Platform. 0 Api credit costs The octopus way. · GitHub
+
+**Author:** Elvio
+
+https://github.com/OctogentAI/Octogent
+
 ## [13-05-2026] LLMs Corrupt Your Documents When You Delegate
 
 **Author:** Marco Mililotti
