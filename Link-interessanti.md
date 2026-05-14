@@ -1,3 +1,13 @@
+## [14-05-2026] LightSeek Foundation Releases TokenSpeed, an Open-Source LLM Inference Engine Targeting TensorRT-LLM-Level Performance for Agentic Workloads - MarkTechPost
+
+**Author:** Marco Mililotti
+
+Qui c'è un nuovo motore per l'inferenza: 
+
+https://www.marktechpost.com/2026/05/07/lightseek-foundation-releases-tokenspeed-an-open-source-llm-inference-engine-targeting-tensorrt-llm-level-performance-for-agentic-workloads/
+
+Ancora in stato preview. Al momento.
+
 ## [14-05-2026] GitHub - OctogentAI/Octogent: Your own personal AI Octogent. Any OS. Any Platform. 0 Api credit costs The octopus way. · GitHub
 
 **Author:** Elvio
