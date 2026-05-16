@@ -1,3 +1,11 @@
+## [16-05-2026] GLM-4.5-Air-Q8_0.gguf · ddh0/GLM-4.5-Air-GGUF at main
+
+**Author:** Cristiano Paris
+
+Ora sto scaricando questo:
+
+https://huggingface.co/ddh0/GLM-4.5-Air-GGUF/blob/main/GLM-4.5-Air-Q8_0.gguf
+
 ## [16-05-2026] x.com
 
 **Author:** ArMyZ
