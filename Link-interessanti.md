@@ -1,3 +1,9 @@
+## [16-05-2026] x.com
+
+**Author:** ArMyZ
+
+https://x.com/gilpinskyy/status/2054254470595330363?s=46&t=I7_38amHi5xSWC17fnC7pQ
+
 ## [16-05-2026] ebay.us
 
 **Author:** Cristiano Paris
