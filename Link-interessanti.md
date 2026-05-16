@@ -1,3 +1,9 @@
+## [16-05-2026] ebay.us
+
+**Author:** Cristiano Paris
+
+https://ebay.us/m/P7d8SN
+
 ## [14-05-2026] LightSeek Foundation Releases TokenSpeed, an Open-Source LLM Inference Engine Targeting TensorRT-LLM-Level Performance for Agentic Workloads - MarkTechPost
 
 **Author:** Marco Mililotti
