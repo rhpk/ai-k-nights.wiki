@@ -1,3 +1,10 @@
+## [18-05-2026] OpenAI Open-Sources Symphony, a SPEC.md for Autonomous Coding Agent Orchestration - InfoQ
+
+**Author:** Marco Mililotti
+
+https://www.infoq.com/news/2026/05/openai-symphony-agents/
+OpenAI offre anche lo Spec.MD file col quale puoi chiedere al tuo coding agent di creare l'orchestratore per te nel linguaggio che preferisci. Sounds interesting 🙂
+
 ## [18-05-2026] gfx906
 
 **Author:** Cristiano Paris
