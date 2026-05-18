@@ -1,3 +1,11 @@
+## [18-05-2026] gfx906
+
+**Author:** Cristiano Paris
+
+@148880830251163 BTW, conoscevi questo?
+
+https://discord.gg/ukcgqjQXsP
+
 ## [18-05-2026] www.asrockrack.com
 
 **Author:** Cristiano Paris
