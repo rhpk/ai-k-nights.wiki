@@ -1,3 +1,11 @@
+## [18-05-2026] www.asrockrack.com
+
+**Author:** Cristiano Paris
+
+Questa mobo si trova a 1000 euro su ebay, incluso il Threadripper da 32 core. Ovviamente va aggiunta la memoria, ma ha 7 slot PCIe 4.0 x16 senza split, mi pare di capire, quindi sono full speed.
+
+https://www.asrockrack.com/general/productdetail.asp?Model=ROMED8-2T#Specifications
+
 ## [16-05-2026] GLM-4.5-Air-Q8_0.gguf · ddh0/GLM-4.5-Air-GGUF at main
 
 **Author:** Cristiano Paris
