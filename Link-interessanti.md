@@ -1,3 +1,9 @@
+## [22-05-2026] it.aliexpress.com
+
+**Author:** Roberto Cespa
+
+https://it.aliexpress.com/item/1005005697175599.html?spm=a2g0o.productlist.main.1.6f5aXeX8XeX8r6&algo_pvid=08d46caf-caac-4637-bced-87ca8a77a57b&algo_exp_id=08d46caf-caac-4637-bced-87ca8a77a57b-0&pdp_ext_f=%7B%22order%22%3A%2222%22%2C%22eval%22%3A%221%22%2C%22fromPage%22%3A%22search%22%7D&pdp_npi=6%40dis%21EUR%21195.49%21156.39%21%21%21221.69%21177.35%21%402103963717794619234983635efdc9%2112000034041908420%21sea%21IT%212455046540%21X%211%210%21n_tag%3A-29919%3Bd%3Af276cba6%3Bm03_new_user%3A-29895&curPageLogUid=bibRnfojrS4X&utparam-url=scene%3Asearch%7Cquery_from%3A%7Cx_object_id%3A1005005697175599%7C_p_origin_prod%3A
+
 ## [18-05-2026] OpenAI Open-Sources Symphony, a SPEC.md for Autonomous Coding Agent Orchestration - InfoQ
 
 **Author:** Marco Mililotti
