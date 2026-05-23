@@ -1,3 +1,10 @@
+## [23-05-2026] GitHub - NousResearch/hermes-agent: The agent that grows with you · GitHub
+
+**Author:** Marco Mililotti
+
+Comunque, l'agente da provare oggi è sicuramente Hermes:
+https://github.com/nousresearch/hermes-agent
+
 ## [22-05-2026] it.aliexpress.com
 
 **Author:** Roberto Cespa
