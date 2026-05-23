@@ -1,3 +1,10 @@
+## [23-05-2026] GitHub - anomalyco/models.dev: An open-source database of AI models. · GitHub
+
+**Author:** Marco Mililotti
+
+Intanto, I creatori di OpenCode hanno fatto questo db:
+https://github.com/anomalyco/models.dev
+
 ## [23-05-2026] GitHub - NousResearch/hermes-agent: The agent that grows with you · GitHub
 
 **Author:** Marco Mililotti
