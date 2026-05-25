@@ -1,3 +1,9 @@
+## [25-05-2026] Intel Introducing USB4STREAM Protocol For Linux - Opening Up Some Nifty Uses For USB4 - Phoronix
+
+**Author:** Cristiano Paris
+
+https://www.phoronix.com/news/Intel-Linux-USB4STREAM
+
 ## [25-05-2026] Le tue scelte relative alla privacy
 
 **Author:** Marco Mililotti
