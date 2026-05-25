@@ -1,3 +1,14 @@
+## [25-05-2026] Le tue scelte relative alla privacy
+
+**Author:** Marco Mililotti
+
+Token-economics...
+Microsoft, NVidia, Uber stanno dicendo tutti la stessa cosa: 
+<<.. _the cost of compute [AI tokens] is far beyond the costs of the employees_ ...>>
+Insomma, alla fin fine costano meno i dipendenti che le IA.
+
+https://finance.yahoo.com/sectors/technology/articles/microsoft-reports-exposing-ai-real-165636598.html
+
 ## [23-05-2026] GitHub - anomalyco/models.dev: An open-source database of AI models. · GitHub
 
 **Author:** Marco Mililotti
