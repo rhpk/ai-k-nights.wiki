@@ -1,3 +1,11 @@
+## [26-05-2026] Meet Turbovec: A Rust Vector Index with Python Bindings, and Built on Google's TurboQuant Algorithm - MarkTechPost
+
+**Author:** Marco Mililotti
+
+https://www.marktechpost.com/2026/05/20/meet-turbovec-a-rust-vector-index-with-python-bindings-and-built-on-googles-turboquant-algorithm/
+
+Le innovazioni di Google implementate in rust e usabili per pipeline RAG, con notevole risparmio di memoria 👍
+
 ## [25-05-2026] Intel Introducing USB4STREAM Protocol For Linux - Opening Up Some Nifty Uses For USB4 - Phoronix
 
 **Author:** Cristiano Paris
