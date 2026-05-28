@@ -1,3 +1,17 @@
+## [28-05-2026] medium.com
+
+**Author:** Marco Mililotti
+
+Lo Spec Driven Development è quello che ha consentito di far funzionare il vibe coding (almeno così credo). I vari 'Claude.md' o 'Agent.md' insieme agli altri 'Soul.md', 'Memory.md' e 'HEARTBEAT.md' etc. sono questo. Specifiche.
+
+Solo che anziché parlare a uno sviluppatore qui si parla a un modello (che vorremmo vedere come uno sviluppatore... vabbè, questo è un altro discorso :D ).
+
+Mi è sempre sembrato eccessivo pensare che infilare tutte le specifiche nel contesto possa funzionare o funzionare sempre. Grafi, memorie a più livelli etc. offrono approcci aggiuntivi interessanti.
+Qui c'è un ulteriore approccio: l'esplicitazione degli intents e delle expectations può essere utile a evitare che il modello si inventi soluzioni a problemi che si è inventato. Secondo me sono sempre specifiche, comunque:
+https://medium.com/activated-thinker/the-method-that-replaces-spec-driven-development-idsd-66e921f6cdf7
+
+Come riporta l'articolo, errori del genere costano cari (centinaia di euro in token al giorno).
+
 ## [26-05-2026] Meet Turbovec: A Rust Vector Index with Python Bindings, and Built on Google's TurboQuant Algorithm - MarkTechPost
 
 **Author:** Marco Mililotti
