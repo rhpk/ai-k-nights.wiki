@@ -1,3 +1,13 @@
+## [01-06-2026] GitHub - pewdiepie-archdaemon/odysseus: Self-hosted AI workspace. · GitHub
+
+**Author:** Marco Mililotti
+
+Un nuovo progetto per l'AI personale, Odysseus:
+
+https://github.com/pewdiepie-archdaemon/odysseus
+
+che combina funzioni da più ambienti diversi, come anche Opencode. Con diretta integrazione degli agenti (IMHO come già fa OoenCode).
+
 ## [28-05-2026] medium.com
 
 **Author:** Marco Mililotti
