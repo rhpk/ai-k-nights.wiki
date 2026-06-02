@@ -1,3 +1,9 @@
+## [02-06-2026] GitHub - algorithmicsuperintelligence/optillm: Optimizing inference proxy for LLMs · GitHub
+
+**Author:** Cristiano Paris
+
+https://github.com/algorithmicsuperintelligence/optillm
+
 ## [01-06-2026] GitHub - pewdiepie-archdaemon/odysseus: Self-hosted AI workspace. · GitHub
 
 **Author:** Marco Mililotti
