@@ -1,3 +1,10 @@
+## [03-06-2026] DFlash - a z-lab Collection
+
+**Author:** Marco Mililotti
+
+Non l'ho provato ma dflash funziona anche con Gemma4, non solo con Qwen...
+https://huggingface.co/collections/z-lab/dflash
+
 ## [03-06-2026] DFlash vs MTP: Qwen3.6 Speculative Decoding Benchmarks with vLLM and llama.cpp
 
 **Author:** Cristiano Paris
