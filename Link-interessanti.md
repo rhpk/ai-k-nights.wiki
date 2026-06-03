@@ -1,3 +1,9 @@
+## [03-06-2026] DFlash vs MTP: Qwen3.6 Speculative Decoding Benchmarks with vLLM and llama.cpp
+
+**Author:** Cristiano Paris
+
+https://kaitchup.substack.com/p/dflash-vs-mtp-qwen36-speculative?shem=dsdf%2Csharefoc%2Cagadiscoversdl%2C%2Csh%2Fx%2Fdiscover%2Fm1%2F4
+
 ## [02-06-2026] GitHub - algorithmicsuperintelligence/optillm: Optimizing inference proxy for LLMs · GitHub
 
 **Author:** Cristiano Paris
