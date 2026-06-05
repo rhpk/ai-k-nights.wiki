@@ -1,3 +1,12 @@
+## [05-06-2026] GitHub - alibaba/open-code-review: Battle-tested at Alibaba's scale. Hybrid architecture code review tool: deterministic pipelines + LLM Agent, precise line-level comments, built-in fine-tuned ruleset (NPE, thread-safety, XSS, SQL injection), OpenAI & Anthropic compatible. · GitHub
+
+**Author:** Marco Mililotti
+
+https://github.com/alibaba/open-code-review
+
+Interessante progetto specializzato per la "code review".
+Può essere usato come skill negli ambienti di coding e può essere integrato nelle pipeline CI/CD.
+
 ## [03-06-2026] DFlash - a z-lab Collection
 
 **Author:** Marco Mililotti
