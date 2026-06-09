@@ -1,3 +1,15 @@
+## [09-06-2026] If Claude Fable stops helping you, you'll never know — Jonathon Ready
+
+**Author:** Marco Mililotti
+
+È uscito Claude Fable 5.
+E sorprende la sua model card:
+https://jonready.com/blog/posts/claude-fable5-is-allowed-to-sabotage-your-app-if-youre-a-competitor.html
+
+In pratica, se il modello pensa che lo stai usando per lo sviluppo di modelli di frontiera, per fare concorrenza (su qualcosa)... anziché dirti non si fa, le safeguards che si attivano non saranno visibili e note all'utente!
+
+Quindi, usando questo modello di frontiera come faccio a sapere se l'output è scadente perché s'è attiva una safeguards?! Non lo posso sapere!
+
 ## [05-06-2026] GitHub - alibaba/open-code-review: Battle-tested at Alibaba's scale. Hybrid architecture code review tool: deterministic pipelines + LLM Agent, precise line-level comments, built-in fine-tuned ruleset (NPE, thread-safety, XSS, SQL injection), OpenAI & Anthropic compatible. · GitHub
 
 **Author:** Marco Mililotti
