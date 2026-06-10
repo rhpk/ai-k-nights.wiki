@@ -1,3 +1,9 @@
+## [10-06-2026] Uber Caps Usage of AI Tools Like Claude Code to Manage Costs
+
+**Author:** m. @ Quo
+
+Btw, roba meno tech di quello che vi passate e più economics: https://simonwillison.net/2026/Jun/3/uber-caps-usage/
+
 ## [09-06-2026] If Claude Fable stops helping you, you'll never know — Jonathon Ready
 
 **Author:** Marco Mililotti
