@@ -1,3 +1,12 @@
+## [11-06-2026] Google's latest DiffusionGemma open AI model comes with a 4x speed boost - Ars Technica
+
+**Author:** Marco Mililotti
+
+Google ha rilasciato un modello diffusion di Gemma4!
+https://arstechnica.com/google/2026/06/googles-latest-diffusiongemma-open-ai-model-comes-with-a-4x-speed-boost/
+
+Se riusciranno a farli affidabili quanto gli autoregressivi sarebbe un bel passo in avanti.
+
 ## [10-06-2026] Uber Caps Usage of AI Tools Like Claude Code to Manage Costs
 
 **Author:** m. @ Quo
