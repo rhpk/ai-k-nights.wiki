@@ -1,3 +1,20 @@
+## [11-06-2026] Pliny the Liberator 🐉󠅫󠄼󠄿󠅆󠄵󠄐󠅀󠄼󠄹󠄾󠅉󠅭 on X: "🚨 JAILBREAK ALERT 🚨
+
+ANTHROPIC: PWNED 🫡
+FABLE-5: LIBERATED 🦋
+
+let's start with the 🐘...
+
+the consensus seems to be that this has been one of the most disappointing model drops of all time, effectively preventing legitimate researchers from contributing their talents to our https://t.co/Z0vdPIt4vY" / X
+
+**Author:** Marco Mililotti
+
+E come dicevi... CVD. Claude Fable 5... l'hanno già jailbreak-ed 😂
+https://x.com/i/status/2064776322979676227
+
+Qui altre info:
+https://www.redhotcyber.com/post/hype-durato-48-ore-claude-fable-5-crackato-a-tempo-record-e-si-riapre-il-dibattito-sul-cloud/
+
 ## [11-06-2026] Google's latest DiffusionGemma open AI model comes with a 4x speed boost - Ars Technica
 
 **Author:** Marco Mililotti
