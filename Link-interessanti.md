@@ -1,3 +1,9 @@
+## [14-06-2026] GitHub - rafska/awesome-local-llm: A curated list of awesome platforms, tools, practices and resources that helps run LLMs locally · GitHub
+
+**Author:** Cristiano Paris
+
+https://github.com/rafska/awesome-local-llm#inference-platforms
+
 ## [11-06-2026] Pliny the Liberator 🐉󠅫󠄼󠄿󠅆󠄵󠄐󠅀󠄼󠄹󠄾󠅉󠅭 on X: "🚨 JAILBREAK ALERT 🚨
 
 ANTHROPIC: PWNED 🫡
