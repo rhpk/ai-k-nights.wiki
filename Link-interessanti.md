@@ -1,3 +1,9 @@
+## [14-06-2026] GitHub - rasbt/LLMs-from-scratch: Implement a ChatGPT-like LLM in PyTorch from scratch, step by step · GitHub
+
+**Author:** Cristiano Paris
+
+https://github.com/rasbt/LLMs-from-scratch
+
 ## [14-06-2026] GitHub - DietrichGebert/ponytail: Makes your AI agent think like the laziest senior dev in the room. The best code is the code you never wrote. · GitHub
 
 **Author:** Cristiano Paris
