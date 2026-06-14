@@ -1,3 +1,14 @@
+## [14-06-2026] Abstract
+
+**Author:** Marco Mililotti
+
+Paper fichissimo, tra l'altro italiano:
+https://arxiv.org/html/2606.13241v1
+
+In pratica hanno creato un router per le query in modo che quelle semplici possano andare automaticamente a modelli "low cost" e solo quelle complesse a modelli più costosi.
+
+C'è già un servizio router NVidia ma questo promette di essere più efficace. Credo si possa già provare sull'infrastruttura italiana di Regolo.
+
 ## [14-06-2026] GitHub - rasbt/LLMs-from-scratch: Implement a ChatGPT-like LLM in PyTorch from scratch, step by step · GitHub
 
 **Author:** Cristiano Paris
