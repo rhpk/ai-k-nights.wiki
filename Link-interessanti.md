@@ -1,3 +1,9 @@
+## [14-06-2026] GitHub - DietrichGebert/ponytail: Makes your AI agent think like the laziest senior dev in the room. The best code is the code you never wrote. · GitHub
+
+**Author:** Cristiano Paris
+
+https://github.com/DietrichGebert/ponytail
+
 ## [14-06-2026] GitHub - rafska/awesome-local-llm: A curated list of awesome platforms, tools, practices and resources that helps run LLMs locally · GitHub
 
 **Author:** Cristiano Paris
