@@ -1,3 +1,9 @@
+## [17-06-2026] Is AI Profitable Yet?
+
+**Author:** Cristiano Paris
+
+https://isaiprofitable.com/
+
 ## [17-06-2026] L'Europa scopre il bottone di spegnimento, e la sovranità AI smette di essere slogan - Tom's Hardware
 
 **Author:** Fabrizio Sebastiani
