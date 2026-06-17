@@ -1,3 +1,10 @@
+## [17-06-2026] GitHub - lyogavin/airllm: AirLLM 70B inference with single 4GB GPU · GitHub
+
+**Author:** Marco Mililotti
+
+https://github.com/lyogavin/airllm
+Geniale. Peccato per le prestazioni "uccise" ma è interessante 🙂
+
 ## [17-06-2026] Who Owns the Code Claude Wrote? – O’Reilly
 
 **Author:** Cristiano Paris
