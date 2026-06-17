@@ -1,3 +1,9 @@
+## [17-06-2026] I Tried Running AI Agents on My MacBook. MLX Was Too Slow. Then I Found oMLX | by Andrew Zhu | May, 2026 | GoPenAI
+
+**Author:** Escape_82
+
+https://blog.gopenai.com/i-tried-running-ai-agents-on-my-macbook-mlx-was-too-slow-then-i-found-omlx-1f0cc7f63273
+
 ## [17-06-2026] Is AI Profitable Yet?
 
 **Author:** Cristiano Paris
