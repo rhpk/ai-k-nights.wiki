@@ -1,3 +1,9 @@
+## [17-06-2026] Who Owns the Code Claude Wrote? – O’Reilly
+
+**Author:** Cristiano Paris
+
+https://www.oreilly.com/radar/who-owns-the-code-claude-wrote/?shem=dsdf,sharefoc,agadiscoversdl,,sh/x/discover/m1/4
+
 ## [17-06-2026] GitHub - JShollaj/awesome-llm-interpretability: A curated list of Large Language Model (LLM) Interpretability resources. · GitHub
 
 **Author:** Cristiano Paris
