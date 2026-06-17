@@ -1,3 +1,9 @@
+## [17-06-2026] L'Europa scopre il bottone di spegnimento, e la sovranità AI smette di essere slogan - Tom's Hardware
+
+**Author:** Fabrizio Sebastiani
+
+https://www.tomshw.it/business/europa-bottone-spegnimento-sovranita-ai-cio
+
 ## [14-06-2026] Abstract
 
 **Author:** Marco Mililotti
