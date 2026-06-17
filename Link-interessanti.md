@@ -1,3 +1,9 @@
+## [17-06-2026] GitHub - JShollaj/awesome-llm-interpretability: A curated list of Large Language Model (LLM) Interpretability resources. · GitHub
+
+**Author:** Cristiano Paris
+
+https://github.com/JShollaj/awesome-llm-interpretability
+
 ## [17-06-2026] I Tried Running AI Agents on My MacBook. MLX Was Too Slow. Then I Found oMLX | by Andrew Zhu | May, 2026 | GoPenAI
 
 **Author:** Escape_82
