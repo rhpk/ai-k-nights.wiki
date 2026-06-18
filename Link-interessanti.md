@@ -1,3 +1,9 @@
+## [18-06-2026] GitHub - vercel/eve: The Framework for Building Agents · GitHub
+
+**Author:** Cristiano Paris
+
+https://github.com/vercel/eve/
+
 ## [17-06-2026] GitHub - lyogavin/airllm: AirLLM 70B inference with single 4GB GPU · GitHub
 
 **Author:** Marco Mililotti
