@@ -1,3 +1,12 @@
+## [19-06-2026] GitHub - langchain-ai/deepagents: The batteries-included agent harness. · GitHub
+
+**Author:** Marco Mililotti
+
+Penso che il migliore harness per fare degli agenti sia questo:
+https://github.com/langchain-ai/deepagents
+Perché permette di avere un harness completo sui cui puoi lavorare usando LangGraph!
+https://www.langchain.com/deep-agents
+
 ## [19-06-2026] GitHub - safishamsi/graphify: AI coding assistant skill (Claude Code, Codex, OpenCode, Cursor, Gemini CLI, and more). Turn any folder of code, SQL schemas, R scripts, shell scripts, docs, papers, images, or videos into a queryable knowledge graph. App code + database schema + infrastructure in one graph. · GitHub
 
 **Author:** Marco Mililotti
