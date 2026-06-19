@@ -1,3 +1,12 @@
+## [19-06-2026] GitHub - safishamsi/graphify: AI coding assistant skill (Claude Code, Codex, OpenCode, Cursor, Gemini CLI, and more). Turn any folder of code, SQL schemas, R scripts, shell scripts, docs, papers, images, or videos into a queryable knowledge graph. App code + database schema + infrastructure in one graph. · GitHub
+
+**Author:** Marco Mililotti
+
+Per una base di codice, trovo utile questo progetto:
+https://github.com/safishamsi/graphify
+Il vantaggio rispetto a Gortex (se ho capito bene) è che Graphify fa ingestion di tutto, documentazione e schemi db compresi, per creare un grafo semantico del codice che puoi usare con un code-agent, risparmiando token e evitando allucinazioni.
+Molte cose mi paiono comuni, ma Gortex è strettamente legato solo al codice.
+
 ## [19-06-2026] GitHub - zzet/gortex: High-performance code-intelligence engine for AI agents and IDE, supports 257 languages, multi repositories, with access via CLI, MCP Server, and API. AI coding agents teammate - expose only needed information, cutting token usage up to 50x. 100% local. · GitHub
 
 **Author:** Cristiano Paris
