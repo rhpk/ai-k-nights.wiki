@@ -1,3 +1,9 @@
+## [19-06-2026] GitHub - zzet/gortex: High-performance code-intelligence engine for AI agents and IDE, supports 257 languages, multi repositories, with access via CLI, MCP Server, and API. AI coding agents teammate - expose only needed information, cutting token usage up to 50x. 100% local. · GitHub
+
+**Author:** Cristiano Paris
+
+https://github.com/zzet/gortex
+
 ## [18-06-2026] GitHub - vercel/eve: The Framework for Building Agents · GitHub
 
 **Author:** Cristiano Paris
