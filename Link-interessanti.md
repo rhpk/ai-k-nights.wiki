@@ -1,3 +1,9 @@
+## [20-06-2026] GitHub - chopratejas/headroom: Compress tool outputs, logs, files, and RAG chunks before they reach the LLM. 60-95% fewer tokens, same answers. Library, proxy, MCP server. · GitHub
+
+**Author:** Cristiano Paris
+
+https://github.com/chopratejas/headroom
+
 ## [19-06-2026] GitHub - langchain-ai/deepagents: The batteries-included agent harness. · GitHub
 
 **Author:** Marco Mililotti
