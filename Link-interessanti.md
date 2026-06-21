@@ -1,3 +1,17 @@
+## [21-06-2026] Bigger models are not the way
+
+**Author:** Marco Mililotti
+
+Bigger [model] is (not) better
+https://arrowtsx.dev/bigger-models/
+<<GLM-5.2 scored a 28% hallucination rate, Opus 4.8 was 36%, Fable 5 was 48%, and *GPT-5.5 was 86%.* >>
+
+Forse quando guardiamo a quali modelli usare (frontiera, open) dovremmo dare anche uno sguardo a quanto allucinano.
+
+Eh sì, dopotutto i modelli frontiera non è detto che siano tanto più performanti di quelli open (opportunamente scelti).
+
+Però IMHO forse sono mediamente più affidabili nel completare un task!?
+
 ## [20-06-2026] GitHub - chopratejas/headroom: Compress tool outputs, logs, files, and RAG chunks before they reach the LLM. 60-95% fewer tokens, same answers. Library, proxy, MCP server. · GitHub
 
 **Author:** Cristiano Paris
