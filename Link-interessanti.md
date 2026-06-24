@@ -1,3 +1,9 @@
+## [24-06-2026] Qwen/Qwen3.6-35B-A3B-FP8 · Hugging Face
+
+**Author:** Cristiano Paris
+
+https://huggingface.co/Qwen/Qwen3.6-35B-A3B-FP8 tipo questo
+
 ## [21-06-2026] Bigger models are not the way
 
 **Author:** Marco Mililotti
