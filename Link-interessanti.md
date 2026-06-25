@@ -1,3 +1,11 @@
+## [25-06-2026] GitHub - Llaminar/llaminar: 🚿 Llaminar: an LLM inferencing engine in C++. · GitHub
+
+**Author:** Cristiano Paris
+
+@148880830251163 
+
+https://github.com/Llaminar/llaminar
+
 ## [24-06-2026] Qwen/Qwen3.6-35B-A3B-FP8 · Hugging Face
 
 **Author:** Cristiano Paris
