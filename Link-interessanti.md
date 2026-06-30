@@ -1,3 +1,15 @@
+## [30-06-2026] GitHub - antirez/ds4: DeepSeek 4 Flash and PRO local inference engine for Metal, CUDA and ROCm · GitHub
+
+**Author:** Marco Mililotti
+
+Antirez, l'italiano che ha fatto Redis (!!) ne ha fatta un'altra delle sue:
+https://github.com/antirez/ds4
+
+Un inference engine specifico per modelli Open di grandi dimensioni per farli girare su hw domestico (Apple, Strix halo etc).
+DeepSeek v4 & family sono i primi.
+
+L'idea è di fare una quantizzazione ... moooolto mirata!
+
 ## [25-06-2026] GitHub - Llaminar/llaminar: 🚿 Llaminar: an LLM inferencing engine in C++. · GitHub
 
 **Author:** Cristiano Paris
