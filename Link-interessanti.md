@@ -1,3 +1,12 @@
+## [04-07-2026] GitHub - aovestdipaperino/tokensave: The most comprehensive code intelligence MCP server for AI coding agents. 40+ tools, 30+ languages, 9 agent integrations. Pre-indexed semantic knowledge graphs for instant code understanding — fewer tokens, fewer tool calls, 100% local. · GitHub
+
+**Author:** Marco Mililotti
+
+Un altro interessante progetto per risparmiare token, ormai decisamente utile... 😉
+https://github.com/aovestdipaperino/tokensave
+
+Usa server MCP anziché proxy. Sviluppatore italiano 👏
+
 ## [30-06-2026] GitHub - antirez/ds4: DeepSeek 4 Flash and PRO local inference engine for Metal, CUDA and ROCm · GitHub
 
 **Author:** Marco Mililotti
