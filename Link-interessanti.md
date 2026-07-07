@@ -1,3 +1,9 @@
+## [07-07-2026] Perché le Big Tech chiamano i filosofi a occuparsi di AI - Agenda Digitale
+
+**Author:** Fabrizio Sebastiani
+
+infatti non lo sappiamo. non è poco utile , infatti servono filosofi https://www.agendadigitale.eu/cultura-digitale/perche-le-big-tech-chiamano-i-filosofi-a-occuparsi-di-ai/
+
 ## [07-07-2026] Che cos'è la singolarità? Esplosione dell'intelligenza AI | Ultralytics
 
 **Author:** Fabrizio Sebastiani
