@@ -1,3 +1,16 @@
+## [07-07-2026] Che cos'è la singolarità? Esplosione dell'intelligenza AI | Ultralytics
+
+**Author:** Fabrizio Sebastiani
+
+In tutto questo discorso mi manca un pezzo fondamentale: chi "imprime" la "volontà" alla AI ? cioè gli obiettivi "ultimi".
+
+Non parlo dell’obbiettivo.. che ne so.... trova la proteina X che mi serve per fare il farmaco contro la malattia Y.
+Parlo di quello più "generale"... ossia in quel caso soddisfare il bisogno umano primordiale di "voglio vivere" altrimenti che me ne faccio della proteina ?
+insomma la "volontà" che è strettamente correlata al libero arbitrio.
+E poi: la AI per funzionare ha bisogno di energia. e Tanta. chi gliela fornisce se non l'uomo? E chi glieda da deve avere un obiettivo preciso in cambio. Nessuno lascerebbe una AI lavorare a gratis e quindi consumare energia per un obiettivo non chiaro e non definito visto che sarebbe la AI stessa ad auto-fissarselo.
+https://www.ultralytics.com/it/glossary/singularity#ulteriori-letture-e-risorse
+non ho trovato risposte a queste domande in giro. e Voi ?
+
 ## [04-07-2026] GitHub - aovestdipaperino/tokensave: The most comprehensive code intelligence MCP server for AI coding agents. 40+ tools, 30+ languages, 9 agent integrations. Pre-indexed semantic knowledge graphs for instant code understanding — fewer tokens, fewer tool calls, 100% local. · GitHub
 
 **Author:** Marco Mililotti
