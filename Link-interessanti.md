@@ -1,3 +1,9 @@
+## [08-07-2026] China May Restrict Access to Its Most Powerful AI Models
+
+**Author:** Cristiano Paris
+
+https://time.com/article/2026/07/07/china-ai-models-alibaba-bytedance/
+
 ## [07-07-2026] Perché le Big Tech chiamano i filosofi a occuparsi di AI - Agenda Digitale
 
 **Author:** Fabrizio Sebastiani
