@@ -1,3 +1,9 @@
+## [15-07-2026] Medium
+
+**Author:** Escape_82
+
+https://medium.com/data-science-in-your-pocket/run-glm-5-2-in-just-25-gb-ram-colibri-6e2d5b7bb51d
+
 ## [08-07-2026] China May Restrict Access to Its Most Powerful AI Models
 
 **Author:** Cristiano Paris
