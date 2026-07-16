@@ -1,3 +1,10 @@
+## [16-07-2026] GitHub - lyogavin/airllm: AirLLM 70B inference with single 4GB GPU · GitHub
+
+**Author:** Marco Mililotti
+
+Fico. C'è un filone di sperimentazione in questa direzione, molto interessante è anche AirLLM :
+https://github.com/lyogavin/airllm
+
 ## [15-07-2026] Medium
 
 **Author:** Escape_82
