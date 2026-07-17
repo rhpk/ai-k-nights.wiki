@@ -1,3 +1,9 @@
+## [17-07-2026] GitHub - rivet-dev/agentos: A faster, lighter, cheaper alternative to sandboxes. Run any coding agent inside an isolated Linux VM, with agent orchestration built in. · GitHub
+
+**Author:** Cristiano Paris
+
+https://github.com/rivet-dev/agentos
+
 ## [16-07-2026] GitHub - lyogavin/airllm: AirLLM 70B inference with single 4GB GPU · GitHub
 
 **Author:** Marco Mililotti
