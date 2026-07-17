@@ -1,3 +1,9 @@
+## [17-07-2026] GitHub - WatermelonBros/reado · GitHub
+
+**Author:** Escape_82
+
+https://github.com/WatermelonBros/reado
+
 ## [17-07-2026] GitHub - rivet-dev/agentos: A faster, lighter, cheaper alternative to sandboxes. Run any coding agent inside an isolated Linux VM, with agent orchestration built in. · GitHub
 
 **Author:** Cristiano Paris
