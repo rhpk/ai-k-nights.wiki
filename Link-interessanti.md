@@ -1,3 +1,10 @@
+## [18-07-2026] Jacquard: A Language for Model-Written Code | FriendMachine Research
+
+**Author:** Marco Mililotti
+
+Un altro progetto interessante è questo linguaggio: 
+https://research.friendmachine.co/jacquard/
+
 ## [17-07-2026] GitHub - WatermelonBros/reado · GitHub
 
 **Author:** Escape_82
