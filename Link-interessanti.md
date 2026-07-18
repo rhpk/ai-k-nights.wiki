@@ -1,3 +1,9 @@
+## [18-07-2026] GitHub - jamiepine/voicebox: The open-source AI voice studio. Clone, dictate, create. · GitHub
+
+**Author:** Escape_82
+
+Con questo mi divertirò, me lo sento https://github.com/jamiepine/voicebox
+
 ## [18-07-2026] Jacquard: A Language for Model-Written Code | FriendMachine Research
 
 **Author:** Marco Mililotti
