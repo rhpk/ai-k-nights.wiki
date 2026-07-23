@@ -1,3 +1,12 @@
+## [23-07-2026] Petals – Run LLMs at home, BitTorrent-style
+
+**Author:** Marco Mililotti
+
+Buongiorno, mancava giusto un bit-torrent per l'inferenza AI:
+https://petals.dev/
+🙂
+Le persone le stanno provando tutte per fare girare i grandi modelli Open...
+
 ## [18-07-2026] GitHub - jamiepine/voicebox: The open-source AI voice studio. Clone, dictate, create. · GitHub
 
 **Author:** Escape_82
