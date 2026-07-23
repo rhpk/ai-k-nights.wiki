@@ -1,3 +1,9 @@
+## [23-07-2026] GitHub - evoiz/Agentic-Design-Patterns · GitHub
+
+**Author:** Cristiano Paris
+
+https://github.com/evoiz/Agentic-Design-Patterns
+
 ## [23-07-2026] Petals – Run LLMs at home, BitTorrent-style
 
 **Author:** Marco Mililotti
