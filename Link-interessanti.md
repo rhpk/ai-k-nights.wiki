@@ -1,3 +1,9 @@
+## [27-07-2026] bottlecapai/ThinkingCap-Qwen3.6-27B · Hugging Face
+
+**Author:** Cristiano Paris
+
+https://huggingface.co/bottlecapai/ThinkingCap-Qwen3.6-27B
+
 ## [23-07-2026] GitHub - evoiz/Agentic-Design-Patterns · GitHub
 
 **Author:** Cristiano Paris
