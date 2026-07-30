@@ -1,3 +1,9 @@
+## [30-07-2026] poolside/Laguna-S-2.1 · Hugging Face
+
+**Author:** Cristiano Paris
+
+https://huggingface.co/poolside/Laguna-S-2.1
+
 ## [27-07-2026] bottlecapai/ThinkingCap-Qwen3.6-27B · Hugging Face
 
 **Author:** Cristiano Paris
