@@ -1,3 +1,9 @@
+## [31-07-2026] llamafile - Run OS LLMs locally from a single executable file
+
+**Author:** Elvio
+
+https://www.mozilla.ai/open-tools/llamafile
+
 ## [30-07-2026] poolside/Laguna-S-2.1 · Hugging Face
 
 **Author:** Cristiano Paris
