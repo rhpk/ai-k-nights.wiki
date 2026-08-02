@@ -1,3 +1,15 @@
+## [02-08-2026] GitHub - diegosouzapw/OmniRoute: Never stop coding. Free MIT AI gateway: one endpoint, 290+ providers (90+ free), 500+ models — Kimi, Claude, GPT, OpenAI, Gemini, GLM, DeepSeek, MiniMax. Works with Claude Code, Codex, Cursor, OpenCode, Cline & Copilot. Quota-aware auto-fallback, RTK+Caveman compression saves 15-95% tokens, MCP/A2A, Desktop/PWA. Built by 500+ contributors · GitHub
+
+**Author:** Marco Mililotti
+
+https://github.com/diegosouzapw/OmniRoute
+Per chi cerca token gratis... sembra la mecca.
+
+Nessuna configurazione, nessun account da creare sui diversi provider!!!
+Endpoint specifici per coding e altro. 
+
+Oh se qualcuno qui lo prova mi fate sapere come va?
+
 ## [02-08-2026] GitHub - langchain-ai/openwiki at console.dev · GitHub
 
 **Author:** Marco Mililotti
