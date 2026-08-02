@@ -1,3 +1,9 @@
+## [02-08-2026] GitHub - langchain-ai/openwiki at console.dev · GitHub
+
+**Author:** Marco Mililotti
+
+https://github.com/langchain-ai/openwiki?ref=console.dev
+
 ## [31-07-2026] llamafile - Run OS LLMs locally from a single executable file
 
 **Author:** Elvio
