@@ -1,3 +1,10 @@
+## [15-08-2026] GitHub - Mte90/linus-torvalds-skill: Distilled Code Reviewer skills/soul from 32k~ email from the kernel newsletter · GitHub
+
+**Author:** Marco Mililotti
+
+Questa è forte 😂 
+https://github.com/Mte90/linus-torvalds-skill
+
 ## [15-08-2026] GitHub - JustVugg/colibri: Run frontier MoE models on hardware you already own — pure C, zero deps, experts streamed from disk. Tiny engine, immense model. 🐦 · GitHub
 
 **Author:** ArMyZ
