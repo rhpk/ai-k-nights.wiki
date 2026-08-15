@@ -1,3 +1,9 @@
+## [15-08-2026] Qwen3.8 - a unsloth Collection
+
+**Author:** Cristiano Paris
+
+https://huggingface.co/collections/unsloth/qwen38
+
 ## [15-08-2026] GitHub - Mte90/linus-torvalds-skill: Distilled Code Reviewer skills/soul from 32k~ email from the kernel newsletter · GitHub
 
 **Author:** Marco Mililotti
