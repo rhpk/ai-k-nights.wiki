@@ -1,3 +1,10 @@
+## [15-08-2026] GitHub - JustVugg/colibri: Run frontier MoE models on hardware you already own — pure C, zero deps, experts streamed from disk. Tiny engine, immense model. 🐦 · GitHub
+
+**Author:** ArMyZ
+
+Buondì cavalieri, ma alla fine avete provato colibrì?
+https://github.com/JustVugg/colibri sembra molto interessante e i numeri sul repo confermano un estremo interesse da parte della community.
+
 ## [02-08-2026] GitHub - diegosouzapw/OmniRoute: Never stop coding. Free MIT AI gateway: one endpoint, 290+ providers (90+ free), 500+ models — Kimi, Claude, GPT, OpenAI, Gemini, GLM, DeepSeek, MiniMax. Works with Claude Code, Codex, Cursor, OpenCode, Cline & Copilot. Quota-aware auto-fallback, RTK+Caveman compression saves 15-95% tokens, MCP/A2A, Desktop/PWA. Built by 500+ contributors · GitHub
 
 **Author:** Marco Mililotti
