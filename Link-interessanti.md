@@ -1,3 +1,12 @@
+## [15-08-2026] Introducing Muse Glimmer: An Open Agentic Model That Runs on Your Device | Meta AI Research
+
+**Author:** Marco Mililotti
+
+Meta torna a pubblicare modelli Open, dopo l'ormai famoso LLama:
+https://research.meta.ai/blog/introducing-muse-glimmer-open-agentic-model
+
+Analisi indipendenti lo posizionano vicino, ma dietro, a Qwen3.6.
+
 ## [15-08-2026] Qwen3.8 - a unsloth Collection
 
 **Author:** Cristiano Paris
