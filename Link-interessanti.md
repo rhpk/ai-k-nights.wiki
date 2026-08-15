@@ -1,3 +1,9 @@
+## [15-08-2026] GitHub - fathyb/carbonyl: Chromium running inside your terminal · GitHub
+
+**Author:** Cristiano Paris
+
+https://github.com/fathyb/carbonyl
+
 ## [15-08-2026] Introducing Muse Glimmer: An Open Agentic Model That Runs on Your Device | Meta AI Research
 
 **Author:** Marco Mililotti
