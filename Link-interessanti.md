@@ -1,3 +1,9 @@
+## [17-08-2026] GitHub - jossephus/chuchu: ssh client for android based on libghostty · GitHub
+
+**Author:** Cristiano Paris
+
+https://github.com/jossephus/chuchu
+
 ## [15-08-2026] GitHub - fathyb/carbonyl: Chromium running inside your terminal · GitHub
 
 **Author:** Cristiano Paris
