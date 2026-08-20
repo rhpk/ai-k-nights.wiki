@@ -1,3 +1,9 @@
+## [20-08-2026] Coding Agent Horror Stories: The Command You Already Approved | Docker
+
+**Author:** Cristiano Paris
+
+Coding Agent Horror Stories: The Command You Already Approved | Docker https://share.google/LTmSCVhVXuIqahbzh
+
 ## [17-08-2026] GitHub - jossephus/chuchu: ssh client for android based on libghostty · GitHub
 
 **Author:** Cristiano Paris
