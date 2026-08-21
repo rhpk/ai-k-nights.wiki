@@ -1,3 +1,9 @@
+## [21-08-2026] The Agent Skills Directory
+
+**Author:** Cristiano Paris
+
+https://www.skills.sh/
+
 ## [20-08-2026] Coding Agent Horror Stories: The Command You Already Approved | Docker
 
 **Author:** Cristiano Paris
