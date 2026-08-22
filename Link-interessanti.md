@@ -1,3 +1,9 @@
+## [22-08-2026] GitHub - rafska/awesome-local-llm: A curated list of awesome platforms, tools, practices and resources that helps run LLMs locally · GitHub
+
+**Author:** Cristiano Paris
+
+https://github.com/rafska/awesome-local-llm
+
 ## [21-08-2026] The Agent Skills Directory
 
 **Author:** Cristiano Paris
