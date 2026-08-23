@@ -1,3 +1,15 @@
+## [23-08-2026] Why your local LLM feels dumber than it is - Machine Learning, LLMs, & AI - Level1Techs Forums
+
+**Author:** Marco Mililotti
+
+https://forum.level1techs.com/t/why-your-local-llm-feels-dumber-than-it-is/253917
+
+Bella e interessante analisi tecnica. 
+<<setting temp too low is why your qwen is sitting there looping unable to escape its THINK output>>.
+
+Benchmark fatti su tutti e 3 i full attention backends di VLLM, verificando con prompt reali l'impatto di una KV cache quantizzata ed altri benchmark ancora.
+Super!
+
 ## [22-08-2026] GitHub - rafska/awesome-local-llm: A curated list of awesome platforms, tools, practices and resources that helps run LLMs locally · GitHub
 
 **Author:** Cristiano Paris
